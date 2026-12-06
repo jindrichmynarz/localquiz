@@ -3018,8 +3018,10 @@ input::file-selector-button {
   overflow: clip;
 }
 
-/* Decorative loops only; the spinner keeps turning, slower, via its own rule. */
-@media (prefers-reduced-motion: reduce) {
+/* Decorative loops only; the spinner keeps turning, slower, via its own rule.
+   Off on phones too, upright or on their side: the mist and trees repaint every frame,
+   which halved the frame rate. */
+@media (prefers-reduced-motion: reduce) or (max-width: 600px) or (max-height: 500px) {
   .waiting-icon svg,
   .star,
   .comet,
@@ -3030,8 +3032,9 @@ input::file-selector-button {
   #dawn::after,
   #dawn i,
   body:has(.final) .grain::before,
-  .horizon.near g,
-  .mist,
+  /* As specific as the .day rules that start them. */
+  .day .horizon.near g,
+  .day .mist,
   .day h1 a::after {
     animation: none;
   }
