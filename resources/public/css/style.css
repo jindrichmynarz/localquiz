@@ -853,7 +853,14 @@ body:has(.final) {
      cut from one pattern. */
   .horizon.near g {
     transform-box: view-box;
-    scale: var(--w) var(--h);
+    /* The ridge stretches to the screen, but each tree keeps the shape it has where the
+       drawing is stretched half as wide again as high, as on a wide screen, at the lesser
+       of the two scales, so that it neither towers on wide screens nor thins on narrow
+       ones. --r is the width scale over the height scale, over that 1.5, that is,
+       (100vw / 1440) / ((--horizon + 1px) / 240) / 1.5. tan(atan2()) divides the lengths.
+       ponytail: 100vw counts a desktop scrollbar, about 1% off. */
+    --r: tan(atan2(100vw, 9 * (var(--horizon) + 1px)));
+    scale: calc(var(--w) * min(1, 1 / var(--r))) calc(var(--h) * min(1, var(--r)));
     /* Softened a little, so that the needles read as a fuzz rather than a hard edge. */
     filter: brightness(var(--b)) blur(.4px);
     /* A gust passing along the ridge, so that the trees further on follow, each swaying at
