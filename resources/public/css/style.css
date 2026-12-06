@@ -2156,6 +2156,15 @@ copy-button {
   text-align: center;
 }
 
+/* One box for every screen: as wide as the column, less its margin and padding, and
+   hung from the same place, so that a new screen changes only what is in it. A box as
+   wide as its text moved with every screen. Not on the projection, whose column has its
+   own measure. */
+#morph:not(.projected) #content {
+  width: calc(100% - 3em);
+  margin-top: 0;
+}
+
 /* Hung from the top, right under the header, rather than centred in the screen, so that
    what the reveal adds under the question cannot move it. */
 #content:has(#question, #answers) {
