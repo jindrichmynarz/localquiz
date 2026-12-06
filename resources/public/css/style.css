@@ -3050,9 +3050,23 @@ input::file-selector-button {
     transition: none;
   }
 
-  /* Hung in the sky rather than passing. */
+  /* Hung in the sky rather than passing. On phones, not at all. */
   .comet {
     opacity: .4;
+
+    @media (max-width: 600px) or (max-height: 500px) {
+      display: none;
+    }
+  }
+
+  /* Still, at about the middle of their twinkle rather than at its peak, some brighter
+     than others. */
+  .star {
+    opacity: .3;
+
+    &:nth-child(3n) {
+      opacity: .55;
+    }
   }
 
   /* No birds rather than birds stuck in the air. */
