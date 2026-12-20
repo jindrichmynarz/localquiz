@@ -50,6 +50,10 @@
     :db/valueType :db.type/string
     :db/maxLength qs/max-string-length
     :db/cardinality :db.cardinality/one}
+   {:db/ident :game/question-asked-at
+    :db/doc "When the current question of a game was asked"
+    :db/valueType :db.type/instant
+    :db/cardinality :db.cardinality/one}
    {:db/ident :game/questions-total
     :db/doc "Number of questions in the game"
     :db/valueType :db.type/long

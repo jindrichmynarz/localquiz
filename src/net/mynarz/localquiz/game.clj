@@ -142,8 +142,8 @@
              (d/q '[:find [?current-question ?question-inst]
                     :in $ ?game-id
                     :where [?game :game/id ?game-id]
-                           [?game :game/current-question ?current-question ?question-tx]
-                           [?question-tx :db/txInstant ?question-inst]]
+                           [?game :game/current-question ?current-question]
+                           [?game :game/question-asked-at ?question-inst]]
                   @db-conn
                   game-id)]
     (-> (qs/resolve-refs (get-defs game-id) (edn/read-string question))
@@ -156,8 +156,7 @@
               (d/q '[:find ?question-inst .
                      :in $ ?game-id
                      :where [?game :game/id ?game-id]
-                            [?game :game/current-question _ ?question-tx]
-                            [?question-tx :db/txInstant ?question-inst]]
+                            [?game :game/question-asked-at ?question-inst]]
                    @db-conn
                    game-id)]
     (.getTime question-inst)))
@@ -182,10 +181,9 @@
               :keys player answer-entity answer answer-time
               :where [?game :game/id ?game-id]
                      [?game :game/players ?player]
-                     [?game :game/current-question _ ?question-tx]
+                     [?game :game/question-asked-at ?question-inst]
                      [?game :game/answers ?answer-entity ?answer-tx]
                      [?answer-entity :answer/player ?player]
-                     [?question-tx :db/txInstant ?question-inst]
                      [(.getTime ?question-inst) ?question-added]
                      [?answer-tx :db/txInstant ?answer-inst]
                      [(.getTime ?answer-inst) ?answer-added]
@@ -401,10 +399,8 @@
          get-answer-ids
          (mapv (partial vector :db/retractEntity))
          (into [[:db/add [:game/id game-id] :game/state :question]
-                ;; Retracted first, as asserting a duplicate question equal to the current
-                ;; one would be a no-op, keeping the old transaction and so its asked-at.
-                [:db.fn/retractAttribute [:game/id game-id] :game/current-question]
                 [:db/add [:game/id game-id] :game/current-question question]
+                [:db/add [:game/id game-id] :game/question-asked-at (java.util.Date.)]
                 [:db/retractEntity q]
                 [:db.fn/call clear-search-fragments game-id]])
          (d/transact db-conn))

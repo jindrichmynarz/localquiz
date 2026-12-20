@@ -63,6 +63,7 @@
                 :game/state :question
                 :game/questions-total 1
                 :game/current-question (pr-str multiple-question)
+                :game/question-asked-at (java.util.Date.)
                 :game/players (vec (map-indexed
                                      (fn [i _] {:player/id (str game-id "-p" i)
                                                 :player/name (str "P" i)

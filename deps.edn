@@ -16,7 +16,7 @@
                                         :git/sha "0a59595a33634406af7b875a0ee9c7cc1207926b"}
         metosin/reitit                 {:mvn/version "0.11.0"}
         mount/mount                    {:mvn/version "0.1.24"}
-        org.replikativ/datahike        {:mvn/version "0.8.1918"}
+        org.replikativ/datahike        {:mvn/version "0.8.2039"}
         ring/ring-devel                {:mvn/version "1.15.0-beta1"}}
  :aliases {:dev {:extra-deps {com.clojure-goes-fast/clj-async-profiler {:mvn/version "1.9.0"}
                               criterium/criterium                      {:mvn/version "0.4.6"}
