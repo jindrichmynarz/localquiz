@@ -528,4 +528,187 @@
                          {:text "🐊 Krokodýl"}
                          {:text "🐸 Žába"}]
                :note [:small [:a {:href "https://freesound.org/s/423454/"} "snarling Snake by florianreichelt"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/849/849186_18601704-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🦭 Lachtan" :correct? true}
+                         {:text "🐻 Medvěd"}
+                         {:text "🐷 Prase"}
+                         {:text "🐕 Pes"}]
+               :note [:small [:a {:href "https://freesound.org/s/849186/"} "Lobo Marino Grunendo - Growling Sea Lion by Diim_1"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/874/874273_15895934-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐒 Lemur" :correct? true}
+                         {:text "🐈 Kočka"}
+                         {:text "🐕 Pes"}
+                         {:text "🦜 Papoušek"}]
+               :note [:small [:a {:href "https://freesound.org/s/874273/"} "Primates - Ring-tail Lemurs; Group Vocalizations by TheKingOfGeeks360"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/854/854418_18304356-lq.ogg"}]
+                      [:p "Kdo vyje na sanitku?"]]
+               :choices [{:text "🐺 Kojot" :correct? true}
+                         {:text "🐕 Pes"}
+                         {:text "🦊 Liška"}
+                         {:text "🥴 Opilý soused"}]
+               :note [:small [:a {:href "https://freesound.org/s/854418/"} "Single Coyote at 230am Reacting to Urban Ambulance Siren by StratiAudio"]
+                      " - License: Attribution 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/864/864338_18438937-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🦗 Saranče" :correct? true}
+                         {:text "🐦 Pták"}
+                         {:text "🐸 Žába"}
+                         {:text "🐁 Myš"}]
+               :note [:small [:a {:href "https://freesound.org/s/864338/"} "The chirping of a grasshopper by Ekirey"]
+                      " - License: Attribution 4.0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/856/856766_16682330-lq.ogg"}]
+                      [:p "Slyšíme včelu?"]]
+               :correct? false
+               :note [:div
+                      [:p "Je to vosa. "]
+                      [:small [:a {:href "https://freesound.org/s/856766/"} "Wasp Buzzing 02 by loganzsound"]
+                       " - License: Creative Commons 0"]]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/867/867542_676927-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐦 Datel" :correct? true}
+                         {:text "🐿️ Veverka"}
+                         {:text "🦫 Bobr"}
+                         {:text "🪓 Dřevorubec"}]
+               :note [:small [:a {:href "https://freesound.org/s/867542/"} "Woodpecker drumming in a pine forest by zachrau"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/861/861135_15895934-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐦 Ledňák obrovský" :correct? true}
+                         {:text "🐒 Opice"}
+                         {:text "🦜 Papoušek"}
+                         {:text "🦉 Sova"}]
+               :note [:small [:a {:href "https://freesound.org/s/861135/"} "Kingfishers - Laughing Kookaburra; Two Calling, Take 2 by TheKingOfGeeks360"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/492/492652_10640208-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🦛 Hroch" :correct? true}
+                         {:text "🦁 Lev"}
+                         {:text "🐊 Krokodýl"}
+                         {:text "🐘 Slon"}]
+               :note [:small [:a {:href "https://freesound.org/s/492652/"} "Hippo Grunts Roar by TheVeoMammoth11"]
+                      " - License: Attribution 3.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/423/423396_7651954-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐒 Vřešťan" :correct? true}
+                         {:text "🦁 Lev"}
+                         {:text "🐗 Divočák"}
+                         {:text "🐻 Medvěd"}]
+               :note [:small [:a {:href "https://freesound.org/s/423396/"} "Howler Monkey - Single, Close, Costa Rica by TRAVELcandies"]
+                      " - License: Attribution NonCommercial 4.0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/51/51060_563130-lq.ogg"}]
+                      [:p "Slyšíme lva?"]]
+               :correct? false
+               :note [:div
+                      [:p "Je to jelen lesní. "]
+                      [:small [:a {:href "https://freesound.org/s/51060/"} "Stag_Recording_Final_For_Freesound.wav by Joan Barnett"]
+                       " - License: Sampling+ 1.0"]]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/822/822939_1544275-lq.ogg"}]
+                      [:p "Slyšíme ptáka?"]]
+               :correct? false
+               :note [:div
+                      [:p "Je to svišť šedý. "]
+                      [:small [:a {:href "https://freesound.org/s/822939/"} "Hoary marmot whistles by SoundsLikeYukon"]
+                       " - License: Creative Commons 0"]]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/155/155115_199526-lq.ogg"}]
+                      [:p "Slyšíme fretku?"]]
+               :correct? true
+               :note [:small [:a {:href "https://freesound.org/s/155115/"} "Ferret by J.Zazvurek"]
+                      " - License: Attribution 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/458/458854_6181234-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐋 Kosatka" :correct? true}
+                         {:text "🦈 Žralok"}
+                         {:text "🦭 Tuleň"}
+                         {:text "🐧 Tučňák"}]
+               :note [:small [:a {:href "https://freesound.org/s/458854/"} "orcas (killer whales) by MBARI_MARS"]
+                      " - License: Attribution NonCommercial 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/527/527844_11431915-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐊 Aligátor" :correct? true}
+                         {:text "🐻 Medvěd"}
+                         {:text "🐄 Kráva"}
+                         {:text "🦛 Hroch"}]
+               :note [:small [:a {:href "https://freesound.org/s/527844/"} "Alligator Growls 02.wav by D.jones"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/637/637065_6922646-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🦗 Kobylka" :correct? true}
+                         {:text "🐸 Žába"}
+                         {:text "🐦 Pták"}
+                         {:text "🐍 Chřestýš"}]
+               :note [:small [:a {:href "https://freesound.org/s/637065/"} "Katydid_rattle_insect_chorus.wav by lukewarm_sound"]
+                      " - License: Creative Commons 0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/736/736425_12109953-lq.ogg"}]
+                      [:p "Slyšíme ptáka?"]]
+               :correct? true
+               :note [:div
+                      [:p "Je to papuchalk. "]
+                      [:small [:a {:href "https://freesound.org/s/736425/"} "Puffin sound by shengjung425"]
+                       " - License: Creative Commons 0"]]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/113/113120_1909897-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐦 Zoborožec" :correct? true}
+                         {:text "🚁 Vrtulník"}
+                         {:text "🦇 Netopýr"}
+                         {:text "🦅 Orel"}]
+               :note [:small [:a {:href "https://freesound.org/s/113120/"} "Hornbill flyby.mp3 by Laklop"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/399/399794_4955305-lq.ogg"}]
+                      [:p "Který pták zpívá?"]]
+               :choices [{:text "🐦 Lyrochvost" :correct? true}
+                         {:text "🦜 Papoušek"}
+                         {:text "🐦 Slavík"}
+                         {:text "🐦‍⬛ Kos"}]
+               :note [:small [:a {:href "https://freesound.org/s/399794/"} "Superb Lyrebird by samarobryn"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/351/351649_279622-lq.ogg"}]
+                      [:p "Který živočich vydává tento zvuk?"]]
+               :choices [{:text "🐦 Střízlík" :correct? true}
+                         {:text "🦉 Sova"}
+                         {:text "🦜 Papoušek"}
+                         {:text "🐦‍⬛ Vrána"}]
+               :note [:small [:a {:href "https://freesound.org/s/351649/"} "canyon_wren.mp3 by alyceobvious"]
                       " - License: Creative Commons 0"]}}}

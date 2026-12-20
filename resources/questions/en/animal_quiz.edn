@@ -538,4 +538,187 @@
                          {:text "🫏 Donkey"}
                          {:text "🦌 Deer"}]
                :note [:small [:a {:href "https://freesound.org/s/850661/"} "Zebras - Grant's Zebra Braying by TheKingOfGeeks360"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/849/849186_18601704-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🦭 Sea lion" :correct? true}
+                         {:text "🐻 Bear"}
+                         {:text "🐷 Pig"}
+                         {:text "🐕 Dog"}]
+               :note [:small [:a {:href "https://freesound.org/s/849186/"} "Lobo Marino Grunendo - Growling Sea Lion by Diim_1"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/874/874273_15895934-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐒 Lemur" :correct? true}
+                         {:text "🐈 Cat"}
+                         {:text "🐕 Dog"}
+                         {:text "🦜 Parrot"}]
+               :note [:small [:a {:href "https://freesound.org/s/874273/"} "Primates - Ring-tail Lemurs; Group Vocalizations by TheKingOfGeeks360"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/854/854418_18304356-lq.ogg"}]
+                      [:p "Who is howling at the ambulance?"]]
+               :choices [{:text "🐺 Coyote" :correct? true}
+                         {:text "🐕 Dog"}
+                         {:text "🦊 Fox"}
+                         {:text "🥴 Drunk neighbour"}]
+               :note [:small [:a {:href "https://freesound.org/s/854418/"} "Single Coyote at 230am Reacting to Urban Ambulance Siren by StratiAudio"]
+                      " - License: Attribution 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/864/864338_18438937-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🦗 Grasshopper" :correct? true}
+                         {:text "🐦 Bird"}
+                         {:text "🐸 Frog"}
+                         {:text "🐁 Mouse"}]
+               :note [:small [:a {:href "https://freesound.org/s/864338/"} "The chirping of a grasshopper by Ekirey"]
+                      " - License: Attribution 4.0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/856/856766_16682330-lq.ogg"}]
+                      [:p "Do we hear a bee?"]]
+               :correct? false
+               :note [:div
+                      [:p "It is a wasp. "]
+                      [:small [:a {:href "https://freesound.org/s/856766/"} "Wasp Buzzing 02 by loganzsound"]
+                       " - License: Creative Commons 0"]]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/867/867542_676927-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐦 Woodpecker" :correct? true}
+                         {:text "🐿️ Squirrel"}
+                         {:text "🦫 Beaver"}
+                         {:text "🪓 Lumberjack"}]
+               :note [:small [:a {:href "https://freesound.org/s/867542/"} "Woodpecker drumming in a pine forest by zachrau"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/861/861135_15895934-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐦 Kookaburra" :correct? true}
+                         {:text "🐒 Monkey"}
+                         {:text "🦜 Parrot"}
+                         {:text "🦉 Owl"}]
+               :note [:small [:a {:href "https://freesound.org/s/861135/"} "Kingfishers - Laughing Kookaburra; Two Calling, Take 2 by TheKingOfGeeks360"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/492/492652_10640208-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🦛 Hippopotamus" :correct? true}
+                         {:text "🦁 Lion"}
+                         {:text "🐊 Crocodile"}
+                         {:text "🐘 Elephant"}]
+               :note [:small [:a {:href "https://freesound.org/s/492652/"} "Hippo Grunts Roar by TheVeoMammoth11"]
+                      " - License: Attribution 3.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/423/423396_7651954-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐒 Howler monkey" :correct? true}
+                         {:text "🦁 Lion"}
+                         {:text "🐗 Wild boar"}
+                         {:text "🐻 Bear"}]
+               :note [:small [:a {:href "https://freesound.org/s/423396/"} "Howler Monkey - Single, Close, Costa Rica by TRAVELcandies"]
+                      " - License: Attribution NonCommercial 4.0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/51/51060_563130-lq.ogg"}]
+                      [:p "Do we hear a lion?"]]
+               :correct? false
+               :note [:div
+                      [:p "It is a red deer stag. "]
+                      [:small [:a {:href "https://freesound.org/s/51060/"} "Stag_Recording_Final_For_Freesound.wav by Joan Barnett"]
+                       " - License: Sampling+ 1.0"]]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/822/822939_1544275-lq.ogg"}]
+                      [:p "Do we hear a bird?"]]
+               :correct? false
+               :note [:div
+                      [:p "It is a hoary marmot. "]
+                      [:small [:a {:href "https://freesound.org/s/822939/"} "Hoary marmot whistles by SoundsLikeYukon"]
+                       " - License: Creative Commons 0"]]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/155/155115_199526-lq.ogg"}]
+                      [:p "Do we hear a ferret?"]]
+               :correct? true
+               :note [:small [:a {:href "https://freesound.org/s/155115/"} "Ferret by J.Zazvurek"]
+                      " - License: Attribution 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/458/458854_6181234-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐋 Orca" :correct? true}
+                         {:text "🦈 Shark"}
+                         {:text "🦭 Seal"}
+                         {:text "🐧 Penguin"}]
+               :note [:small [:a {:href "https://freesound.org/s/458854/"} "orcas (killer whales) by MBARI_MARS"]
+                      " - License: Attribution NonCommercial 4.0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/527/527844_11431915-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐊 Alligator" :correct? true}
+                         {:text "🐻 Bear"}
+                         {:text "🐄 Cow"}
+                         {:text "🦛 Hippopotamus"}]
+               :note [:small [:a {:href "https://freesound.org/s/527844/"} "Alligator Growls 02.wav by D.jones"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/637/637065_6922646-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🦗 Katydid" :correct? true}
+                         {:text "🐸 Frog"}
+                         {:text "🐦 Bird"}
+                         {:text "🐍 Rattlesnake"}]
+               :note [:small [:a {:href "https://freesound.org/s/637065/"} "Katydid_rattle_insect_chorus.wav by lukewarm_sound"]
+                      " - License: Creative Commons 0"]}
+              {:type :yesno
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/736/736425_12109953-lq.ogg"}]
+                      [:p "Do we hear a bird?"]]
+               :correct? true
+               :note [:div
+                      [:p "It is a puffin. "]
+                      [:small [:a {:href "https://freesound.org/s/736425/"} "Puffin sound by shengjung425"]
+                       " - License: Creative Commons 0"]]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/113/113120_1909897-lq.ogg"}]
+                      [:p "Who makes this sound?"]]
+               :choices [{:text "🐦 Hornbill" :correct? true}
+                         {:text "🚁 Helicopter"}
+                         {:text "🦇 Bat"}
+                         {:text "🦅 Eagle"}]
+               :note [:small [:a {:href "https://freesound.org/s/113120/"} "Hornbill flyby.mp3 by Laklop"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/399/399794_4955305-lq.ogg"}]
+                      [:p "Which bird is singing?"]]
+               :choices [{:text "🐦 Lyrebird" :correct? true}
+                         {:text "🦜 Parrot"}
+                         {:text "🐦 Nightingale"}
+                         {:text "🐦‍⬛ Blackbird"}]
+               :note [:small [:a {:href "https://freesound.org/s/399794/"} "Superb Lyrebird by samarobryn"]
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:audio {:src "https://cdn.freesound.org/previews/351/351649_279622-lq.ogg"}]
+                      [:p "Which animal makes this sound?"]]
+               :choices [{:text "🐦 Wren" :correct? true}
+                         {:text "🦉 Owl"}
+                         {:text "🦜 Parrot"}
+                         {:text "🐦‍⬛ Crow"}]
+               :note [:small [:a {:href "https://freesound.org/s/351649/"} "canyon_wren.mp3 by alyceobvious"]
                       " - License: Creative Commons 0"]}}}
