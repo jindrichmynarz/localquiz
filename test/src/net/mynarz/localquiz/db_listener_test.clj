@@ -54,7 +54,7 @@
                (disj session-ids (second player-ids))))))))
 
 (deftest refresher
-  (let [<refresh (a/sub async/refresh-pub [fixtures/moderator-id :render] (a/chan 1))]
+  (let [<refresh (a/sub async/refresh-pub fixtures/moderator-id (a/chan 1))]
     (d/transact db-conn [{:game/id fixtures/game-id
                           :game/state :question}])
     (is (= {:session-id fixtures/moderator-id}

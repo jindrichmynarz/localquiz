@@ -1,5 +1,5 @@
 (ns net.mynarz.localquiz.sse
-  (:require [net.mynarz.localquiz.async :refer [refresh-pub throttle]]
+  (:require [net.mynarz.localquiz.async :refer [drain refresh-pub]]
             [net.mynarz.localquiz.config :refer [config]]
             [net.mynarz.localquiz.cpu-pool :refer [on-cpu-pool]]
             [net.mynarz.localquiz.util :as util]
@@ -46,14 +46,9 @@
     session-id :sid
     :as request}]
   (let [game-id (or player-game-id session-id)
-        ;; Render refreshes re-render the current state, so a pending one stands for any
-        ;; that arrive after it and the rest can be dropped.
-        <ch (a/sub refresh-pub [session-id :render] (a/chan (a/dropping-buffer 1)))
-        <throttled-ch (throttle (:max-refresh-ms config) <ch)
-        ;; Signals and redirects each carry something the client must receive, so they
-        ;; are neither dropped nor throttled.
-        ;; ponytail: if a client stops reading, 16 pending events then block the publication.
-        <events (a/sub refresh-pub [session-id :event] (a/chan 16))
+        ;; Refreshes and events share the channel until the next drain.
+        ;; ponytail: 64 refreshes for a session pending at once block the publication.
+        <ch (a/sub refresh-pub session-id (a/chan 64))
         ; Poison pill for work cancelling
         <cancel (a/chan)]
     (hk-adapter/->sse-response
@@ -69,35 +64,42 @@
            (loop [last-view-hash last-event-id]
              (a/alt!!
                [<cancel]
-               (doseq [ch [<throttled-ch <ch <events <cancel]]
+               (doseq [ch [<ch <cancel]]
                  (a/close! ch))
 
-               [<events]
-               ([{:keys [redirect signals]
-                  :as event}]
-                (when event
-                  (if signals
-                    (patch-signals! sse-gen signals)
-                    (redirect! sse-gen redirect))
-                  (recur last-view-hash)))
-
-               [<throttled-ch]
-               ([_]
-                (recur
-                  (on-cpu-pool ; CPU work on real threads
-                    (if-some [new-view (try-on-error (views/morph-view request))]
-                      (let [new-view-str (h/html new-view)
-                            ; This is a very fast hash
-                            new-view-hash (Integer/toHexString (hash new-view-str))]
-                          ; Only send an event if the view has changed
-                          (when-not (= last-view-hash new-view-hash)
-                            (log/infof "Rendering game %s for session %s." game-id session-id)
-                            (d*/patch-elements! sse-gen
-                                                new-view-str
-                                                {d*/use-view-transition true}))
-                          new-view-hash)
-                      ; Skip re-render in case of an error
-                      last-view-hash))))
+               [<ch]
+               ([item]
+                (when item
+                  ;; Signals and redirects each carry something the client must
+                  ;; receive, so all are sent. Refreshes re-render the current state,
+                  ;; so one render covers all of them.
+                  (let [{:keys [events render?]} (drain <ch item)]
+                    (doseq [{:keys [redirect signals]} events]
+                      (if signals
+                        (patch-signals! sse-gen signals)
+                        (redirect! sse-gen redirect)))
+                    ;; A redirect leaves the page, so rendering it is wasted.
+                    (if (and render? (not-any? :redirect events))
+                      (let [new-view-hash
+                            (on-cpu-pool ; CPU work on real threads
+                              (if-some [new-view (try-on-error (views/morph-view request))]
+                                (let [new-view-str (h/html new-view)
+                                      ; This is a very fast hash
+                                      new-view-hash (Integer/toHexString (hash new-view-str))]
+                                  ; Only send an event if the view has changed
+                                  (when-not (= last-view-hash new-view-hash)
+                                    (log/infof "Rendering game %s for session %s." game-id session-id)
+                                    (d*/patch-elements! sse-gen
+                                                        new-view-str
+                                                        {d*/use-view-transition true}))
+                                  new-view-hash)
+                                ; Skip re-render in case of an error
+                                last-view-hash))]
+                        ;; Throttles renders: whatever arrives meanwhile waits for the
+                        ;; next drain, events included.
+                        (Thread/sleep ^long (:max-refresh-ms config))
+                        (recur new-view-hash))
+                      (recur last-view-hash)))))
 
                ; We want work cancelling to have higher priority.
                :priority true))))
