@@ -253,6 +253,9 @@
        [:i.comet
         {:style (format "left:%d%%;--y:%d;rotate:%ddeg;animation-duration:%ds;animation-delay:%ds"
                         left y angle duration delay)}])
+     ; After the stars, which it hides, and before the birds, which cross the sun.
+     [:div#dawn
+      [:i]]
      ; The flapping cycle is eight half beats, 60% of it, then the glide. Numbers go in with
      ; %s, as %f would follow the locale's decimal comma.
      (for [{:keys [y size duration delay beat phase reverse? swoops banks]} birds]
@@ -262,8 +265,6 @@
                              (/ (Math/round (/ beat 0.0075)) 10.0) phase)
                      (apply str (map-indexed (fn [i m] (format ";--m%d:%s" (inc i) m)) swoops))
                      (apply str (map-indexed (fn [i r] (format ";--r%d:%sdeg" (inc i) r)) banks)))}])
-     [:div#dawn
-      [:i]]
      ; Two ridges, so that the mist of the day can lie between them.
      (svg "horizon-far.svg")
      [:i.mist.mist-far]
