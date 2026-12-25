@@ -901,4 +901,136 @@
                :note [:div
                       [:p "It is a female moose with a wet coat. "]
                       [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"} "Nasses Fell Elchkuh Wildpark Klein-Auheim Juni 2012 by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Bufo_bufo_%28spoor%29_01%28js%29%2C_Biebrza_National_Park_%28Poland%29.jpg/960px-Bufo_bufo_%28spoor%29_01%28js%29%2C_Biebrza_National_Park_%28Poland%29.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🐸 Toad" :correct? true}
+                         {:text "🦀 Crab"}
+                         {:text "🐢 Turtle"}
+                         {:text "🐦‍⬛ Crow"}]
+               :note [:div
+                      [:p "It is a common toad. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Bufo_bufo_(spoor)_01(js),_Biebrza_National_Park_(Poland).jpg"} "Bufo bufo (spoor) 01(js), Biebrza National Park (Poland) by Jerzy Strzelecki"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Seagull_footprints.jpg/960px-Seagull_footprints.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🐦 Seagull" :correct? true}
+                         {:text "🕊️ Pigeon"}
+                         {:text "🐓 Rooster"}
+                         {:text "🦉 Owl"}]
+               :note [:div
+                      [:p "These are seagulls. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Seagull_footprints.jpg"} "Seagull footprints by Battuaruna"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg/960px-Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🐦‍⬛ Magpie" :correct? true}
+                         {:text "🦆 Duck"}
+                         {:text "🦉 Owl"}
+                         {:text "🐿️ Squirrel"}]
+               :note [:div
+                      [:p "It is a Eurasian magpie. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg"} "Pica pica footprints H2934 Harakanvarpaat lumessa C by Anneli Salo"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kangaroo_prints_%283215419240%29.jpg/960px-Kangaroo_prints_%283215419240%29.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🦘 Kangaroo" :correct? true}
+                         {:text "🦌 Deer"}
+                         {:text "🐴 Horse"}
+                         {:text "🐇 Rabbit"}]
+               :note [:div
+                      [:p "It is an eastern grey kangaroo. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Kangaroo_prints_(3215419240).jpg"} "Kangaroo prints (3215419240) by John Tann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Dromedary_Footprint_in_Sand.jpg/960px-Dromedary_Footprint_in_Sand.jpg"}]
+                      [:p "Whose footprint is this?"]]
+               :choices [{:text "🐪 Camel" :correct? true}
+                         {:text "🐘 Elephant"}
+                         {:text "🐴 Horse"}
+                         {:text "🦛 Hippopotamus"}]
+               :note [:div
+                      [:p "It is a dromedary. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Dromedary_Footprint_in_Sand.jpg"} "Dromedary Footprint in Sand by Bjørn Christian Tørrissen"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Hasenspuren_2.JPG/960px-Hasenspuren_2.JPG"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🐇 Hare" :correct? true}
+                         {:text "🦊 Fox"}
+                         {:text "🐈 Cat"}
+                         {:text "🦌 Deer"}]
+               :note [:div
+                      [:p "It is a European hare. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Hasenspuren_2.JPG"} "Hasenspuren 2 by Böhringer Friedrich"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/2.5"} "CC BY-SA 2.5"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/North_American_River_Otter_track%2C_Kings_River%2C_Arkansas.jpg/960px-North_American_River_Otter_track%2C_Kings_River%2C_Arkansas.jpg"}]
+                      [:p "Whose footprint is this?"]]
+               :choices [{:text "🦦 Otter" :correct? true}
+                         {:text "🐈 Cat"}
+                         {:text "🦆 Duck"}
+                         {:text "🐇 Hare"}]
+               :note [:div
+                      [:p "It is a North American river otter. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:North_American_River_Otter_track,_Kings_River,_Arkansas.jpg"} "North American River Otter track, Kings River, Arkansas by TaviEllis"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Huellas_de_mano_pelada_%28Procyon_cancrivorus%29%2C_Uruguay%2C_2022.jpg/960px-Huellas_de_mano_pelada_%28Procyon_cancrivorus%29%2C_Uruguay%2C_2022.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🦝 Raccoon" :correct? true}
+                         {:text "🐒 Monkey"}
+                         {:text "🦔 Hedgehog"}
+                         {:text "🐸 Frog"}]
+               :note [:div
+                      [:p "It is a crab-eating raccoon. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Huellas_de_mano_pelada_(Procyon_cancrivorus),_Uruguay,_2022.jpg"} "Huellas de mano pelada (Procyon cancrivorus), Uruguay, 2022 by Enrique González, National Museum of Natural History, Uruguay"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/4.0"} "CC BY 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Meles-Meles_Tracks.jpg/960px-Meles-Meles_Tracks.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🦡 Badger" :correct? true}
+                         {:text "🐕 Dog"}
+                         {:text "🐈 Cat"}
+                         {:text "🐇 Hare"}]
+               :note [:div
+                      [:p "It is a European badger. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Meles-Meles_Tracks.jpg"} "Meles-Meles Tracks by DooferKiin"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Canis_lupus_tracks.jpg/960px-Canis_lupus_tracks.jpg"}]
+                      [:p "Whose footprints are these?"]]
+               :choices [{:text "🐺 Wolf" :correct? true}
+                         {:text "🐻 Bear"}
+                         {:text "🐈 Lynx"}
+                         {:text "🦡 Badger"}]
+               :note [:div
+                      [:p "It is a grey wolf. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Canis_lupus_tracks.jpg"} "Canis lupus tracks by an unknown U.S. Fish & Wildlife Service employee"]
+                       " - License: Public domain, via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Polar_bear_track.JPG/960px-Polar_bear_track.JPG"}]
+                      [:p "Whose footprint is this?"]]
+               :choices [{:text "🐻‍❄️ Polar bear" :correct? true}
+                         {:text "🐺 Wolf"}
+                         {:text "🦭 Seal"}
+                         {:text "🦶 Barefoot human"}]
+               :note [:div
+                      [:p "It is a polar bear. The marks between the toes come from its fur. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Polar_bear_track.JPG"} "Polar bear track by Paxson Woelber"]
                        " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}}}

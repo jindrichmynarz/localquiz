@@ -891,4 +891,136 @@
                :note [:div
                       [:p "Je to losice s mokrou srstí. "]
                       [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"} "Nasses Fell Elchkuh Wildpark Klein-Auheim Juni 2012 by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Bufo_bufo_%28spoor%29_01%28js%29%2C_Biebrza_National_Park_%28Poland%29.jpg/960px-Bufo_bufo_%28spoor%29_01%28js%29%2C_Biebrza_National_Park_%28Poland%29.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🐸 Ropucha" :correct? true}
+                         {:text "🦀 Krab"}
+                         {:text "🐢 Želva"}
+                         {:text "🐦‍⬛ Vrána"}]
+               :note [:div
+                      [:p "Je to ropucha obecná. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Bufo_bufo_(spoor)_01(js),_Biebrza_National_Park_(Poland).jpg"} "Bufo bufo (spoor) 01(js), Biebrza National Park (Poland) by Jerzy Strzelecki"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Seagull_footprints.jpg/960px-Seagull_footprints.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🐦 Racek" :correct? true}
+                         {:text "🕊️ Holub"}
+                         {:text "🐓 Kohout"}
+                         {:text "🦉 Sova"}]
+               :note [:div
+                      [:p "Jsou to racci. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Seagull_footprints.jpg"} "Seagull footprints by Battuaruna"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg/960px-Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🐦‍⬛ Straka" :correct? true}
+                         {:text "🦆 Kachna"}
+                         {:text "🦉 Sova"}
+                         {:text "🐿️ Veverka"}]
+               :note [:div
+                      [:p "Je to straka obecná. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Pica_pica_footprints_H2934_Harakanvarpaat_lumessa_C.jpg"} "Pica pica footprints H2934 Harakanvarpaat lumessa C by Anneli Salo"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kangaroo_prints_%283215419240%29.jpg/960px-Kangaroo_prints_%283215419240%29.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🦘 Klokan" :correct? true}
+                         {:text "🦌 Jelen"}
+                         {:text "🐴 Kůň"}
+                         {:text "🐇 Králík"}]
+               :note [:div
+                      [:p "Je to klokan obrovský. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Kangaroo_prints_(3215419240).jpg"} "Kangaroo prints (3215419240) by John Tann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Dromedary_Footprint_in_Sand.jpg/960px-Dromedary_Footprint_in_Sand.jpg"}]
+                      [:p "Čí je to stopa?"]]
+               :choices [{:text "🐪 Velbloud" :correct? true}
+                         {:text "🐘 Slon"}
+                         {:text "🐴 Kůň"}
+                         {:text "🦛 Hroch"}]
+               :note [:div
+                      [:p "Je to velbloud jednohrbý. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Dromedary_Footprint_in_Sand.jpg"} "Dromedary Footprint in Sand by Bjørn Christian Tørrissen"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Hasenspuren_2.JPG/960px-Hasenspuren_2.JPG"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🐇 Zajíc" :correct? true}
+                         {:text "🦊 Liška"}
+                         {:text "🐈 Kočka"}
+                         {:text "🦌 Jelen"}]
+               :note [:div
+                      [:p "Je to zajíc polní. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Hasenspuren_2.JPG"} "Hasenspuren 2 by Böhringer Friedrich"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/2.5"} "CC BY-SA 2.5"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/North_American_River_Otter_track%2C_Kings_River%2C_Arkansas.jpg/960px-North_American_River_Otter_track%2C_Kings_River%2C_Arkansas.jpg"}]
+                      [:p "Čí je to stopa?"]]
+               :choices [{:text "🦦 Vydra" :correct? true}
+                         {:text "🐈 Kočka"}
+                         {:text "🦆 Kachna"}
+                         {:text "🐇 Zajíc"}]
+               :note [:div
+                      [:p "Je to vydra severoamerická. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:North_American_River_Otter_track,_Kings_River,_Arkansas.jpg"} "North American River Otter track, Kings River, Arkansas by TaviEllis"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Huellas_de_mano_pelada_%28Procyon_cancrivorus%29%2C_Uruguay%2C_2022.jpg/960px-Huellas_de_mano_pelada_%28Procyon_cancrivorus%29%2C_Uruguay%2C_2022.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🦝 Mýval" :correct? true}
+                         {:text "🐒 Opice"}
+                         {:text "🦔 Ježek"}
+                         {:text "🐸 Žába"}]
+               :note [:div
+                      [:p "Je to mýval jižní "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Huellas_de_mano_pelada_(Procyon_cancrivorus),_Uruguay,_2022.jpg"} "Huellas de mano pelada (Procyon cancrivorus), Uruguay, 2022 by Enrique González, National Museum of Natural History, Uruguay"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/4.0"} "CC BY 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Meles-Meles_Tracks.jpg/960px-Meles-Meles_Tracks.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🦡 Jezevec" :correct? true}
+                         {:text "🐕 Pes"}
+                         {:text "🐈 Kočka"}
+                         {:text "🐇 Zajíc"}]
+               :note [:div
+                      [:p "Je to jezevec lesní. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Meles-Meles_Tracks.jpg"} "Meles-Meles Tracks by DooferKiin"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Canis_lupus_tracks.jpg/960px-Canis_lupus_tracks.jpg"}]
+                      [:p "Čí jsou to stopy?"]]
+               :choices [{:text "🐺 Vlk" :correct? true}
+                         {:text "🐻 Medvěd"}
+                         {:text "🐈 Rys"}
+                         {:text "🦡 Jezevec"}]
+               :note [:div
+                      [:p "Je to vlk obecný. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Canis_lupus_tracks.jpg"} "Canis lupus tracks by an unknown U.S. Fish & Wildlife Service employee"]
+                       " - License: Public domain, via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Polar_bear_track.JPG/960px-Polar_bear_track.JPG"}]
+                      [:p "Čí je to stopa?"]]
+               :choices [{:text "🐻‍❄️ Lední medvěd" :correct? true}
+                         {:text "🐺 Vlk"}
+                         {:text "🦭 Tuleň"}
+                         {:text "🦶 Bosý člověk"}]
+               :note [:div
+                      [:p "Je to lední medvěd. Rýhy mezi prsty jsou otisky srsti. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Polar_bear_track.JPG"} "Polar bear track by Paxson Woelber"]
                        " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}}}
