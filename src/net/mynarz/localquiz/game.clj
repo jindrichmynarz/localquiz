@@ -384,17 +384,20 @@
            (evaluate-answers! game-id))))
 
 (defn next-question!
-  "Get the next question for `game-id`.
+  "Get the next question for `game-id`, in the order the game was created with.
   Removes the question from the game and sets it as the current question.
   Returns nil if there are no more questions."
   [^String game-id]
-  (when-let [[q question] (d/q '[:find [?q ?question]
-                                 :in $ ?game-id
-                                 :where [?game :game/id ?game-id]
-                                        [?game :game/questions ?q]
-                                        [?q :question/edn ?question]]
-                               @db-conn
-                               game-id)]
+  ;; Entity IDs ascend in the order in which the questions were transacted.
+  (when-let [[q question] (->> game-id
+                               (d/q '[:find ?q ?question
+                                      :in $ ?game-id
+                                      :where [?game :game/id ?game-id]
+                                             [?game :game/questions ?q]
+                                             [?q :question/edn ?question]]
+                                    @db-conn)
+                               (sort-by first)
+                               first)]
     (->> game-id
          get-answer-ids
          (mapv (partial vector :db/retractEntity))

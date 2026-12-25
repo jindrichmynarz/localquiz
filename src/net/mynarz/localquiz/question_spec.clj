@@ -217,9 +217,13 @@
   ; Question time-out in seconds
   pos-int?)
 
+(s/def ::ordered?
+  ; Whether to ask the questions in their given order instead of shuffling them
+  boolean?)
+
 (s/def ::data
   (s/keys :req-un [::questions]
-          :opt-un [::creators ::defs ::time-out]))
+          :opt-un [::creators ::defs ::ordered? ::time-out]))
 
 (defn oversized-report
   "Report the parts of `data` too long to store in Datahike, or nil when they all fit.

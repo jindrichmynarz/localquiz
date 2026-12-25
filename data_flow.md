@@ -159,7 +159,7 @@ sequenceDiagram
 
     B->>H: POST /create (question source + count)
     H->>A: create-game!
-    A->>A: Parse + resolve $defs, shuffle questions, take N
+    A->>A: Parse + resolve $defs, shuffle questions (unless :ordered?), take N
     A->>A: Generate random public game ID
     A->>DB: transact {game/id, game/moderator :sid, game/state :new, game/questions, game/questions-total, game/defs}
     A->>A: refresh-session! {redirect: "/host/:game-id"}

@@ -91,15 +91,15 @@
             defs (mapv (fn [[id value]]
                          {:def/id id
                           :def/value (pr-str value)})
-                       (:defs success))]
+                       (:defs success))
+            {:keys [ordered? questions]} success
+            selected-questions (->> (if ordered? questions (shuffle questions))
+                                    (take number-of-questions)
+                                    (map pr-str))]
         (lay-out-networks! success)
         (game/create-game! game-id
                            sid
-                           (->> success
-                                :questions
-                                shuffle
-                                (take number-of-questions)
-                                (map pr-str))
+                           selected-questions
                            defs
                            (:time-out success))
         (refresh-session! request {:redirect (str "/host/" game-id)})))))

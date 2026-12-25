@@ -10,12 +10,13 @@ Much of the ideas and code in this application are taken from Anders Murphy's [h
 
 A quiz is an [EDN](https://github.com/edn-format/edn) file describing a set of questions. Localquiz provides few built-in quizzes, but you can also upload your own quiz that follows the format defined next.
 
-Quizzes are formatted as a map with one required and two optional keys:
+Quizzes are formatted as a map with one required and several optional keys:
 
 ```clj
 {:questions [,,,]      ; Required. A collection of questions (at least one). Duplicates are kept.
  :creators  #{,,,}     ; Optional. Who made the quiz.
  :defs      {,,,}      ; Optional. Reusable values referenced from questions.
+ :ordered?  true       ; Optional. Ask the questions in the given order, so make them a vector. Shuffled by default.
  :time-out  45}       ; Optional. Seconds to answer each question. Defaults to 45.
 ```
 
