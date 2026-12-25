@@ -711,4 +711,184 @@
                          {:text "🦜 Papoušek"}
                          {:text "🐦‍⬛ Vrána"}]
                :note [:small [:a {:href "https://freesound.org/s/351649/"} "canyon_wren.mp3 by alyceobvious"]
-                      " - License: Creative Commons 0"]}}}
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Red_feathers1b_%288305328265%29.jpg/960px-Red_feathers1b_%288305328265%29.jpg"}]
+                      [:p "Čí je to peří?"]]
+               :choices [{:text "🦜 Papoušek" :correct? true}
+                         {:text "🦚 Páv"}
+                         {:text "🐓 Kohout"}
+                         {:text "🦩 Plameňák"}]
+               :note [:div
+                      [:p "Je to ara arakanga. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Red_feathers1b_(8305328265).jpg"} "Red feathers1b (8305328265) by psyberartist"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Peacock_feathers_%287187688564%29.jpg/960px-Peacock_feathers_%287187688564%29.jpg"}]
+                      [:p "Čí je to peří?"]]
+               :choices [{:text "🦚 Páv" :correct? true}
+                         {:text "🦃 Krocan"}
+                         {:text "🦜 Papoušek"}
+                         {:text "🦆 Kachna"}]
+               :note [:div
+                      [:p "Je to páv. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Peacock_feathers_(7187688564).jpg"} "Peacock feathers (7187688564) by Noel Reynolds"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG/960px-Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG"}]
+                      [:p "Čí je to peří?"]]
+               :choices [{:text "🐔 Slepice" :correct? true}
+                         {:text "🦉 Sova"}
+                         {:text "🦅 Orel"}
+                         {:text "🦃 Krocan"}]
+               :note [:div
+                      [:p "Je to slepice faverolka. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG"} "Gefieder Deutsches Lachshuhn Vogelpark Viernheim 2012 by 4028mdk09"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Tiger_Stripes_%2829808869755%29.jpg/960px-Tiger_Stripes_%2829808869755%29.jpg"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🐅 Tygr" :correct? true}
+                         {:text "🐆 Levhart"}
+                         {:text "🦓 Zebra"}
+                         {:text "🦊 Liška"}]
+               :note [:div
+                      [:p "Je to tygr ussurijský. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Tiger_Stripes_(29808869755).jpg"} "Tiger Stripes (29808869755) by Mathias Appel"]
+                       " - License: " [:a {:href "https://creativecommons.org/publicdomain/zero/1.0/"} "CC0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cheetah_fur.JPG/960px-Cheetah_fur.JPG"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🐆 Gepard" :correct? true}
+                         {:text "🐆 Levhart"}
+                         {:text "🐆 Jaguár"}
+                         {:text "🐕 Dalmatin"}]
+               :note [:div
+                      [:p "Je to gepard štíhlý. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Cheetah_fur.JPG"} "Cheetah fur by Wegmann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG/960px-Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🦌 Jelen" :correct? true}
+                         {:text "🐴 Kůň"}
+                         {:text "🐐 Koza"}
+                         {:text "🐈 Rys"}]
+               :note [:div
+                      [:p "Je to jelen sika v letní srsti. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG"} "Sommerfell Sikahirsch Juni 2012 Wildpark Alte Fasanerie by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Mangalitza_wol%2C_haar.jpg/960px-Mangalitza_wol%2C_haar.jpg"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🐖 Prase" :correct? true}
+                         {:text "🐑 Ovce"}
+                         {:text "🐩 Pudl"}
+                         {:text "🦙 Alpaka"}]
+               :note [:div
+                      [:p "Je to mangalica, kudrnaté plemeno prasete. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Mangalitza_wol,_haar.jpg"} "Mangalitza wol, haar by Royal Mangalitsa"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Crocodile3.JPG/960px-Crocodile3.JPG"}]
+                      [:p "Čí je to kůže?"]]
+               :choices [{:text "🐊 Krokodýl" :correct? true}
+                         {:text "🐢 Želva"}
+                         {:text "🐍 Had"}
+                         {:text "🦎 Ještěrka"}]
+               :note [:div
+                      [:p "Je to krokodýl nilský. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Crocodile3.JPG"} "Crocodile3 by Wegmann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nilpferdhaut_050501.jpg/960px-Nilpferdhaut_050501.jpg"}]
+                      [:p "Čí je to kůže?"]]
+               :choices [{:text "🦛 Hroch" :correct? true}
+                         {:text "🐘 Slon"}
+                         {:text "🦏 Nosorožec"}
+                         {:text "🐋 Velryba"}]
+               :note [:div
+                      [:p "Je to hroch obojživelný. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nilpferdhaut_050501.jpg"} "Nilpferdhaut 050501 by BS Thurner Hof"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Elephas_Maximus_Skin.jpg/960px-Elephas_Maximus_Skin.jpg"}]
+                      [:p "Čí je to kůže?"]]
+               :choices [{:text "🐘 Slon" :correct? true}
+                         {:text "🦏 Nosorožec"}
+                         {:text "🦛 Hroch"}
+                         {:text "🐢 Želva"}]
+               :note [:div
+                      [:p "Je to slon indický. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Elephas_Maximus_Skin.jpg"} "Elephas Maximus Skin by Alexander Klink"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/3.0"} "CC BY 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Equus_quagga_boehmi_%28skin%29.jpg/960px-Equus_quagga_boehmi_%28skin%29.jpg"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🦓 Zebra" :correct? true}
+                         {:text "🐅 Bílý tygr"}
+                         {:text "🦒 Okapi"}
+                         {:text "🦨 Skunk"}]
+               :note [:div
+                      [:p "Je to zebra Böhmova. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Equus_quagga_boehmi_(skin).jpg"} "Equus quagga boehmi (skin) by © Hans Hillewaert"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Giraffenfell.JPG/960px-Giraffenfell.JPG"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🦒 Žirafa" :correct? true}
+                         {:text "🐆 Levhart"}
+                         {:text "🐄 Kráva"}
+                         {:text "🐴 Kůň"}]
+               :note [:div
+                      [:p "Je to žirafa síťovaná. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Giraffenfell.JPG"} "Giraffenfell by Oceancetaceen (Alice Chodura)"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg/960px-Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🐄 Kráva" :correct? true}
+                         {:text "🦁 Lev"}
+                         {:text "🐪 Velbloud"}
+                         {:text "🐕 Pes"}]
+               :note [:div
+                      [:p "Je to skotský náhorní skot. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg"} "Hohendubrau Thräna - Wildpark - Highland 07 ies by Frank Vincentz"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Brown_and_white_Border_Collie_coat.jpg/960px-Brown_and_white_Border_Collie_coat.jpg"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🐕 Pes" :correct? true}
+                         {:text "🐄 Kráva"}
+                         {:text "🐹 Morče"}
+                         {:text "🦊 Liška"}]
+               :note [:div
+                      [:p "Je to border kolie. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Brown_and_white_Border_Collie_coat.jpg"} "Brown and white Border Collie coat by Joselodos"]
+                       " - License: " [:a {:href "https://creativecommons.org/publicdomain/zero/1.0/"} "CC0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG/960px-Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"}]
+                      [:p "Čí je to srst?"]]
+               :choices [{:text "🫎 Los" :correct? true}
+                         {:text "🐻 Medvěd"}
+                         {:text "🐗 Divočák"}
+                         {:text "🦬 Bizon"}]
+               :note [:div
+                      [:p "Je to losice s mokrou srstí. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"} "Nasses Fell Elchkuh Wildpark Klein-Auheim Juni 2012 by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}}}

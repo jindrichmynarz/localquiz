@@ -721,4 +721,184 @@
                          {:text "🦜 Parrot"}
                          {:text "🐦‍⬛ Crow"}]
                :note [:small [:a {:href "https://freesound.org/s/351649/"} "canyon_wren.mp3 by alyceobvious"]
-                      " - License: Creative Commons 0"]}}}
+                      " - License: Creative Commons 0"]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Red_feathers1b_%288305328265%29.jpg/960px-Red_feathers1b_%288305328265%29.jpg"}]
+                      [:p "Whose feathers are these?"]]
+               :choices [{:text "🦜 Parrot" :correct? true}
+                         {:text "🦚 Peacock"}
+                         {:text "🐓 Rooster"}
+                         {:text "🦩 Flamingo"}]
+               :note [:div
+                      [:p "It is a scarlet macaw. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Red_feathers1b_(8305328265).jpg"} "Red feathers1b (8305328265) by psyberartist"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Peacock_feathers_%287187688564%29.jpg/960px-Peacock_feathers_%287187688564%29.jpg"}]
+                      [:p "Whose feathers are these?"]]
+               :choices [{:text "🦚 Peacock" :correct? true}
+                         {:text "🦃 Turkey"}
+                         {:text "🦜 Parrot"}
+                         {:text "🦆 Duck"}]
+               :note [:div
+                      [:p "It is a peacock. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Peacock_feathers_(7187688564).jpg"} "Peacock feathers (7187688564) by Noel Reynolds"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/2.0"} "CC BY 2.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG/960px-Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG"}]
+                      [:p "Whose feathers are these?"]]
+               :choices [{:text "🐔 Chicken" :correct? true}
+                         {:text "🦉 Owl"}
+                         {:text "🦅 Eagle"}
+                         {:text "🦃 Turkey"}]
+               :note [:div
+                      [:p "It is a chicken of the Deutsches Lachshuhn breed. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Gefieder_Deutsches_Lachshuhn_Vogelpark_Viernheim_2012.JPG"} "Gefieder Deutsches Lachshuhn Vogelpark Viernheim 2012 by 4028mdk09"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Tiger_Stripes_%2829808869755%29.jpg/960px-Tiger_Stripes_%2829808869755%29.jpg"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🐅 Tiger" :correct? true}
+                         {:text "🐆 Leopard"}
+                         {:text "🦓 Zebra"}
+                         {:text "🦊 Fox"}]
+               :note [:div
+                      [:p "It is a Siberian tiger. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Tiger_Stripes_(29808869755).jpg"} "Tiger Stripes (29808869755) by Mathias Appel"]
+                       " - License: " [:a {:href "https://creativecommons.org/publicdomain/zero/1.0/"} "CC0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cheetah_fur.JPG/960px-Cheetah_fur.JPG"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🐆 Cheetah" :correct? true}
+                         {:text "🐆 Leopard"}
+                         {:text "🐆 Jaguar"}
+                         {:text "🐕 Dalmatian"}]
+               :note [:div
+                      [:p "It is a cheetah. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Cheetah_fur.JPG"} "Cheetah fur by Wegmann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG/960px-Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🦌 Deer" :correct? true}
+                         {:text "🐴 Horse"}
+                         {:text "🐐 Goat"}
+                         {:text "🐈 Lynx"}]
+               :note [:div
+                      [:p "It is a sika deer in its summer coat. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Sommerfell_Sikahirsch_Juni_2012_Wildpark_Alte_Fasanerie.JPG"} "Sommerfell Sikahirsch Juni 2012 Wildpark Alte Fasanerie by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Mangalitza_wol%2C_haar.jpg/960px-Mangalitza_wol%2C_haar.jpg"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🐖 Pig" :correct? true}
+                         {:text "🐑 Sheep"}
+                         {:text "🐩 Poodle"}
+                         {:text "🦙 Alpaca"}]
+               :note [:div
+                      [:p "It is a Mangalica, a curly-haired pig breed. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Mangalitza_wol,_haar.jpg"} "Mangalitza wol, haar by Royal Mangalitsa"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/4.0"} "CC BY-SA 4.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Crocodile3.JPG/960px-Crocodile3.JPG"}]
+                      [:p "Whose skin is this?"]]
+               :choices [{:text "🐊 Crocodile" :correct? true}
+                         {:text "🐢 Turtle"}
+                         {:text "🐍 Snake"}
+                         {:text "🦎 Lizard"}]
+               :note [:div
+                      [:p "It is a Nile crocodile. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Crocodile3.JPG"} "Crocodile3 by Wegmann"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nilpferdhaut_050501.jpg/960px-Nilpferdhaut_050501.jpg"}]
+                      [:p "Whose skin is this?"]]
+               :choices [{:text "🦛 Hippopotamus" :correct? true}
+                         {:text "🐘 Elephant"}
+                         {:text "🦏 Rhinoceros"}
+                         {:text "🐋 Whale"}]
+               :note [:div
+                      [:p "It is a hippopotamus. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nilpferdhaut_050501.jpg"} "Nilpferdhaut 050501 by BS Thurner Hof"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Elephas_Maximus_Skin.jpg/960px-Elephas_Maximus_Skin.jpg"}]
+                      [:p "Whose skin is this?"]]
+               :choices [{:text "🐘 Elephant" :correct? true}
+                         {:text "🦏 Rhinoceros"}
+                         {:text "🦛 Hippopotamus"}
+                         {:text "🐢 Tortoise"}]
+               :note [:div
+                      [:p "It is an Asian elephant. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Elephas_Maximus_Skin.jpg"} "Elephas Maximus Skin by Alexander Klink"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by/3.0"} "CC BY 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Equus_quagga_boehmi_%28skin%29.jpg/960px-Equus_quagga_boehmi_%28skin%29.jpg"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🦓 Zebra" :correct? true}
+                         {:text "🐅 White tiger"}
+                         {:text "🦒 Okapi"}
+                         {:text "🦨 Skunk"}]
+               :note [:div
+                      [:p "It is a Grant's zebra. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Equus_quagga_boehmi_(skin).jpg"} "Equus quagga boehmi (skin) by © Hans Hillewaert"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Giraffenfell.JPG/960px-Giraffenfell.JPG"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🦒 Giraffe" :correct? true}
+                         {:text "🐆 Leopard"}
+                         {:text "🐄 Cow"}
+                         {:text "🐴 Horse"}]
+               :note [:div
+                      [:p "It is a reticulated giraffe. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Giraffenfell.JPG"} "Giraffenfell by Oceancetaceen (Alice Chodura)"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg/960px-Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🐄 Cow" :correct? true}
+                         {:text "🦁 Lion"}
+                         {:text "🐪 Camel"}
+                         {:text "🐕 Dog"}]
+               :note [:div
+                      [:p "It is a Highland cow. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Hohendubrau_Thr%C3%A4na_-_Wildpark_-_Highland_07_ies.jpg"} "Hohendubrau Thräna - Wildpark - Highland 07 ies by Frank Vincentz"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Brown_and_white_Border_Collie_coat.jpg/960px-Brown_and_white_Border_Collie_coat.jpg"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🐕 Dog" :correct? true}
+                         {:text "🐄 Cow"}
+                         {:text "🐹 Guinea pig"}
+                         {:text "🦊 Fox"}]
+               :note [:div
+                      [:p "It is a Border Collie. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Brown_and_white_Border_Collie_coat.jpg"} "Brown and white Border Collie coat by Joselodos"]
+                       " - License: " [:a {:href "https://creativecommons.org/publicdomain/zero/1.0/"} "CC0"] ", via Wikimedia Commons"]]}
+              {:type :multiple
+               :text [:div
+                      [:img {:src "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG/960px-Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"}]
+                      [:p "Whose fur is this?"]]
+               :choices [{:text "🫎 Moose" :correct? true}
+                         {:text "🐻 Bear"}
+                         {:text "🐗 Wild boar"}
+                         {:text "🦬 Bison"}]
+               :note [:div
+                      [:p "It is a female moose with a wet coat. "]
+                      [:small [:a {:href "https://commons.wikimedia.org/wiki/File:Nasses_Fell_Elchkuh_Wildpark_Klein-Auheim_Juni_2012.JPG"} "Nasses Fell Elchkuh Wildpark Klein-Auheim Juni 2012 by 4028mdk09, taken at Wildpark Alte Fasanerie Klein-Auheim"]
+                       " - License: " [:a {:href "https://creativecommons.org/licenses/by-sa/3.0"} "CC BY-SA 3.0"] ", via Wikimedia Commons"]]}}}
