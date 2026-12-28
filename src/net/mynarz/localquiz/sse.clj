@@ -48,9 +48,13 @@
   (let [game-id (or player-game-id session-id)
         ;; Refreshes and events share the channel until the next drain.
         ;; ponytail: 64 refreshes for a session pending at once block the publication.
-        <ch (a/sub refresh-pub session-id (a/chan 64))
+        <ch (a/chan 64)
+        ;; Keep the publication itself: after `mount/stop`, `refresh-pub` no longer refers to it,
+        ;; but the connection still has to unsubscribe from it.
+        publication refresh-pub
         ; Poison pill for work cancelling
         <cancel (a/chan)]
+    (a/sub publication session-id <ch)
     (hk-adapter/->sse-response
       request
       {hk-adapter/write-profile (brotli/->brotli-profile)
@@ -61,51 +65,59 @@
          ; Ensures at least one render on connect
          (a/>!! <ch :first-render)
          (util/thread
-           (loop [last-view-hash last-event-id]
-             (a/alt!!
-               [<cancel]
-               (doseq [ch [<ch <cancel]]
-                 (a/close! ch))
+           (try
+             (loop [last-view-hash last-event-id]
+               (a/alt!!
+                 [<cancel]
+                 nil
 
-               [<ch]
-               ([item]
-                (when item
-                  ;; Signals and redirects each carry something the client must
-                  ;; receive, so all are sent. Refreshes re-render the current state,
-                  ;; so one render covers all of them.
-                  (let [{:keys [events render?]} (drain <ch item)]
-                    (doseq [{:keys [redirect signals]} events]
-                      (if signals
-                        (patch-signals! sse-gen signals)
-                        (redirect! sse-gen redirect)))
-                    ;; A redirect leaves the page, so rendering it is wasted.
-                    (if (and render? (not-any? :redirect events))
-                      (let [new-view-hash
-                            (on-cpu-pool ; CPU work on real threads
-                              (if-some [new-view (try-on-error (views/morph-view request))]
-                                (let [new-view-str (h/html new-view)
-                                      ; This is a very fast hash
-                                      new-view-hash (Integer/toHexString (hash new-view-str))]
-                                  ; Only send an event if the view has changed
-                                  (when-not (= last-view-hash new-view-hash)
-                                    (log/infof "Rendering game %s for session %s." game-id session-id)
-                                    (d*/patch-elements! sse-gen
-                                                        new-view-str
-                                                        {d*/use-view-transition true}))
-                                  new-view-hash)
-                                ; Skip re-render in case of an error
-                                last-view-hash))]
-                        ;; Throttles renders: whatever arrives meanwhile waits for the
-                        ;; next drain, events included.
-                        (Thread/sleep ^long (:max-refresh-ms config))
-                        (recur new-view-hash))
-                      (recur last-view-hash)))))
+                 [<ch]
+                 ([item]
+                  (when item
+                    ;; Signals and redirects each carry something the client must
+                    ;; receive, so all are sent. Refreshes re-render the current state,
+                    ;; so one render covers all of them.
+                    (let [{:keys [events render?]} (drain <ch item)]
+                      (doseq [{:keys [redirect signals]} events]
+                        (try-on-error
+                          (if signals
+                            (patch-signals! sse-gen signals)
+                            (redirect! sse-gen redirect))))
+                      ;; A redirect leaves the page, so rendering it is wasted.
+                      (if (and render? (not-any? :redirect events))
+                        (let [new-view-hash
+                              (on-cpu-pool ; CPU work on real threads
+                                ;; Covers `h/html` too, which realizes the lazy parts of the view.
+                                (try-on-error
+                                  (let [new-view-str (h/html (views/morph-view request))
+                                        ; This is a very fast hash
+                                        new-view-hash (Integer/toHexString (hash new-view-str))]
+                                    ; Only send an event if the view has changed
+                                    (when-not (= last-view-hash new-view-hash)
+                                      (log/infof "Rendering game %s for session %s." game-id session-id)
+                                      (d*/patch-elements! sse-gen
+                                                          new-view-str
+                                                          {d*/use-view-transition true}))
+                                    new-view-hash)))]
+                          ;; Throttles renders: whatever arrives meanwhile waits for the
+                          ;; next drain, events included.
+                          (Thread/sleep ^long (:max-refresh-ms config))
+                          ;; No new hash after an error, so that the next refresh retries.
+                          (recur (or new-view-hash last-view-hash)))
+                        (recur last-view-hash)))))
 
-               ; We want work cancelling to have higher priority.
-               :priority true))))
+                 ; We want work cancelling to have higher priority.
+                 :priority true))
+             (finally
+               ;; A subscribed channel nobody reads would fill up and block the publication
+               ;; for every session.
+               (a/unsub publication session-id <ch)
+               (a/close! <ch)
+               ;; Closing does not release a put already waiting on a full channel; taking does.
+               (while (a/poll! <ch))))))
 
        hk-adapter/on-close
        (fn [sse-gen status]
          (log/infof "Closing the session %s to game %s with status %s." session-id game-id status)
-         (a/>!! <cancel :cancel)
+         (a/close! <cancel)
          (d*/close-sse! sse-gen))})))
