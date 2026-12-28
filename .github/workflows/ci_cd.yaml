@@ -48,4 +48,9 @@ jobs:
 
       - name: Deploy
         if: ${{ github.ref == 'refs/heads/main' }}
-        run: scp target/app.jar ${{ secrets.USERNAME }}@${{ secrets.HOST }}:/home/app
+        env:
+          APP_JAR: /home/app/app.jar
+        # Rename into place: overwriting the JAR breaks class loading in the JVM still running from it.
+        run: |
+          scp target/app.jar "${{ secrets.USERNAME }}@${{ secrets.HOST }}:$APP_JAR.new"
+          ssh ${{ secrets.USERNAME }}@${{ secrets.HOST }} "mv $APP_JAR.new $APP_JAR"
