@@ -48,13 +48,9 @@
   (let [game-id (or player-game-id session-id)
         ;; Refreshes and events share the channel until the next drain.
         ;; ponytail: 64 refreshes for a session pending at once block the publication.
-        <ch (a/chan 64)
-        ;; Keep the publication itself: after `mount/stop`, `refresh-pub` no longer refers to it,
-        ;; but the connection still has to unsubscribe from it.
-        publication refresh-pub
+        <ch (a/sub refresh-pub session-id (a/chan 64))
         ; Poison pill for work cancelling
         <cancel (a/chan)]
-    (a/sub publication session-id <ch)
     (hk-adapter/->sse-response
       request
       {hk-adapter/write-profile (brotli/->brotli-profile)
@@ -80,9 +76,8 @@
                     (let [{:keys [events render?]} (drain <ch item)]
                       (doseq [{:keys [redirect signals]} events]
                         (try-on-error
-                          (if signals
-                            (patch-signals! sse-gen signals)
-                            (redirect! sse-gen redirect))))
+                          (cond signals (patch-signals! sse-gen signals)
+                                redirect (redirect! sse-gen redirect))))
                       ;; A redirect leaves the page, so rendering it is wasted.
                       (if (and render? (not-any? :redirect events))
                         (let [new-view-hash
@@ -111,7 +106,7 @@
              (finally
                ;; A subscribed channel nobody reads would fill up and block the publication
                ;; for every session.
-               (a/unsub publication session-id <ch)
+               (a/unsub refresh-pub session-id <ch)
                (a/close! <ch)
                ;; Closing does not release a put already waiting on a full channel; taking does.
                (while (a/poll! <ch))))))
